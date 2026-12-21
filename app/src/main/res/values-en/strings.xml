@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">My Library</string>
+    <string name="kitap_ekle">Add book</string>
+    <string name="kaydet">Save</string>
+    <string name="sil">Delete</string>
+    <string name="yazar">Author</string>
+    <string name="kitap_adi">Book name</string>
+    <string name="okundu">Read</string>
+    <string name="tur">Genre</string>
+</resources>
