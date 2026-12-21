@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Kitaplığım</string>
+    <string name="kitap_ekle">Kitap ekle</string>
+    <string name="kaydet">Kaydet</string>
+    <string name="sil">Sil</string>
+    <string name="yazar">Yazar</string>
+    <string name="kitap_adi">Kitap adı</string>
+    <string name="okundu">Okundu</string>
+    <string name="tur">Tür</string>
+</resources>
